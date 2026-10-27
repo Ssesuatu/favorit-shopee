@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://favorit-shopee-pc.godmedsos.chatgpt.site/sitemap.xml
