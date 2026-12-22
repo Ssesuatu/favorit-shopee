@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://favorit-shopee-pc.godmedsos.chatgpt.site/sitemap.xml
+Sitemap: https://ssesuatu.github.io/favorit-shopee/sitemap.xml
